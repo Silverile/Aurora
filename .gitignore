@@ -1,0 +1,18 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# CAD / slicer temp
+*.bak
+*.tmp
+*.3mf.bak
+
+# Claude local settings
+.claude/settings.local.json
